@@ -13,7 +13,6 @@ Incorporated: 2026
 
 /* LEADERSHIP */
 Founder & CEO: Michael N Mukahanana
-Co-Founder & CTO: Ashell T. Gonese
 
 /* MISSION */
 Building sovereign AI infrastructure for enterprises. Air-gapped, on-premise, owned by you.
