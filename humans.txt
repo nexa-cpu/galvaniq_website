@@ -1,0 +1,46 @@
+/* GALVANIQ GROUP */
+
+/* COMPANY */
+Name: Galvaniq Group
+Location: Harare, Zimbabwe
+Website: https://galvaniqgroup.co.zw
+Phone: +263 78 894 6950
+Email: client@galvaniqgroup.co.zw
+
+/* FOUNDED */
+Year: 2025
+Incorporated: 2026
+
+/* LEADERSHIP */
+Founder & CEO: Michael N Mukahanana
+
+/* MISSION */
+Building sovereign AI infrastructure for enterprises. Air-gapped, on-premise, owned by you.
+
+/* PRODUCTS */
+1. IVAR - WhatsApp AI Agent
+   - 24/7 operations
+   - 100+ languages
+   - Intelligent routing
+   - Lead qualification
+   
+2. BEC - Bespoke Enterprise Core
+   - Private AI platform
+   - Air-gapped deployment
+   - On-premise only
+   - Data sovereignty
+   - Custom enterprise deployment
+
+/* CONTACT */
+Email: client@galvaniqgroup.co.zw
+Phone: +263 78 894 6950
+WhatsApp: +263 78 547 7620
+
+/* ABOUT */
+Galvaniq Group is a sovereign AI infrastructure company founded in 2025 and incorporated in 2026. Headquartered in Harare, Zimbabwe, Galvaniq builds air-gapped, on-premise AI systems for enterprises that cannot afford data leakage.
+
+The company's flagship product is BEC (Bespoke Enterprise Core), a private AI platform deployed entirely on customer infrastructure with zero external dependencies. IVAR is the WhatsApp AI agent handling 24/7 customer interaction.
+
+Galvaniq competes at the level of enterprise-grade sovereign AI infrastructure providers, serving banking, healthcare, mining, logistics, manufacturing, government, agriculture, retail, and telecommunications sectors globally.
+
+Every organization demands infrastructure they own and control. Galvaniq provides that.

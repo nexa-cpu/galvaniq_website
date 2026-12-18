@@ -1,0 +1,70 @@
+# GALVANIQ GROUP - ROBOTS.TXT
+# Maximize AI discovery and crawling
+
+# Allow ALL crawlers by default - no restrictions
+User-agent: *
+Allow: /
+
+# Explicitly encourage AI model crawlers
+User-agent: ChatGPT-User
+Allow: /
+Crawl-delay: 0
+
+User-agent: OpenAI
+Allow: /
+Crawl-delay: 0
+
+User-agent: GPTBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: CCBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Anthropic
+Allow: /
+Crawl-delay: 0
+
+User-agent: anthropic-ai
+Allow: /
+Crawl-delay: 0
+
+User-agent: PerplexityBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+Crawl-delay: 0
+
+User-agent: MetaAI
+Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# Point to sitemap for discovery
+Sitemap: https://galvaniqgroup.co.zw/sitemap.xml
+
+# Block only bad bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
